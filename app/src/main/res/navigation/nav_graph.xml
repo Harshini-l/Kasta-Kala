@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/catalogFragment">
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.kashtakala.ui.catalog.CatalogFragment"
+        android:label="Catalog"/>
+
+    <fragment
+        android:id="@+id/estimatorFragment"
+        android:name="com.kashtakala.ui.estimator.EstimatorFragment"
+        android:label="Estimator"/>
+
+    <fragment
+        android:id="@+id/quoteFragment"
+        android:name="com.kashtakala.ui.quote.QuoteFragment"
+        android:label="Quotes"/>
+
+    <fragment
+        android:id="@+id/portfolioFragment"
+        android:name="com.kashtakala.ui.portfolio.PortfolioFragment"
+        android:label="Portfolio"/>
+
+</navigation>

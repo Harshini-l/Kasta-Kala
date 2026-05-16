@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h200v120H0z"/>
+    <!-- Bed frame -->
+    <path android:fillColor="#8D6E63" android:pathData="M15,55h170v50H15z"/>
+    <!-- Headboard -->
+    <path android:fillColor="#5D4037" android:pathData="M15,25h40v32H15z"/>
+    <!-- Mattress -->
+    <path android:fillColor="#FFCCBC" android:pathData="M55,58h125v44H55z"/>
+    <!-- Pillows -->
+    <path android:fillColor="#FFFFFF" android:pathData="M60,62h40v20H60zM110,62h40v20h-40z"/>
+    <!-- Blanket -->
+    <path android:fillColor="#FF8A65" android:pathData="M55,82h125v18H55z"/>
+    <!-- Legs -->
+    <path android:fillColor="#4E342E" android:pathData="M20,105h10v10H20zM170,105h10v10h-10z"/>
+    <!-- Storage drawers -->
+    <path android:fillColor="#6D4C41" android:pathData="M20,60h30v40H20z"/>
+    <path android:fillColor="#BCAAA4" android:pathData="M30,75h10v5H30zM30,85h10v5H30z"/>
+</vector>

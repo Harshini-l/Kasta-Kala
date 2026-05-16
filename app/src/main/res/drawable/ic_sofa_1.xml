@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <!-- Background -->
+    <path android:fillColor="#EFEBE9" android:pathData="M0,0h200v120H0z"/>
+    <!-- Sofa body -->
+    <path android:fillColor="#8D6E63" android:pathData="M20,70h160v30H20z"/>
+    <!-- Sofa back -->
+    <path android:fillColor="#6D4C41" android:pathData="M20,40h160v32H20z"/>
+    <!-- Left arm -->
+    <path android:fillColor="#5D4037" android:pathData="M10,45h15v55H10z"/>
+    <!-- Right arm -->
+    <path android:fillColor="#5D4037" android:pathData="M175,45h15v55h-15z"/>
+    <!-- Cushions -->
+    <path android:fillColor="#A1887F" android:pathData="M25,72h65v26H25z"/>
+    <path android:fillColor="#A1887F" android:pathData="M110,72h65v26h-65z"/>
+    <!-- Legs -->
+    <path android:fillColor="#4E342E" android:pathData="M25,100h10v10H25zM165,100h10v10h-10z"/>
+    <!-- Label -->
+    <path android:fillColor="#5D4037" android:pathData="M70,20h60v15H70z"/>
+</vector>

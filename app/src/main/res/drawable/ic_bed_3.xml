@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#E3F2FD" android:pathData="M0,0h200v120H0z"/>
+    <!-- Posts -->
+    <path android:fillColor="#1565C0" android:pathData="M20,10h10v100H20zM170,10h10v100h-10z"/>
+    <!-- Top bunk -->
+    <path android:fillColor="#1976D2" android:pathData="M30,15h140v5H30z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M30,20h140v30H30z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M35,22h50v15H35z"/>
+    <!-- Bottom bunk -->
+    <path android:fillColor="#1976D2" android:pathData="M30,60h140v5H30z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M30,65h140v30H30z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M35,67h50v15H35z"/>
+    <!-- Ladder -->
+    <path android:fillColor="#0D47A1" android:pathData="M170,20h8v80h-8z"/>
+    <path android:fillColor="#0D47A1" android:pathData="M170,35h8v5h-8zM170,50h8v5h-8zM170,65h8v5h-8zM170,80h8v5h-8z"/>
+</vector>

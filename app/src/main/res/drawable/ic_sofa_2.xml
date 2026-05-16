@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#E8EAF6" android:pathData="M0,0h200v120H0z"/>
+    <!-- L-shape sofa long part -->
+    <path android:fillColor="#7986CB" android:pathData="M10,50h130v50H10z"/>
+    <!-- L-shape sofa short part -->
+    <path android:fillColor="#7986CB" android:pathData="M130,70h60v30h-60z"/>
+    <!-- Back long -->
+    <path android:fillColor="#5C6BC0" android:pathData="M10,30h130v22H10z"/>
+    <!-- Back short -->
+    <path android:fillColor="#5C6BC0" android:pathData="M140,50h50v22h-50z"/>
+    <!-- Cushions -->
+    <path android:fillColor="#9FA8DA" android:pathData="M15,52h40v46H15zM60,52h40v46H60zM105,52h30v46h-30z"/>
+    <path android:fillColor="#9FA8DA" android:pathData="M135,72h50v26h-50z"/>
+    <!-- Legs -->
+    <path android:fillColor="#3949AB" android:pathData="M15,100h8v10H15zM125,100h8v10h-8zM135,100h8v10h-8zM182,100h8v10h-8z"/>
+</vector>

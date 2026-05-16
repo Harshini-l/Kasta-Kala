@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#F3E5F5" android:pathData="M0,0h200v120H0z"/>
+    <!-- Wardrobe body -->
+    <path android:fillColor="#7B1FA2" android:pathData="M20,10h160v105H20z"/>
+    <!-- Door dividers -->
+    <path android:fillColor="#4A148C" android:pathData="M60,10h5v105H60zM100,10h5v105h-5zM140,10h5v105h-5z"/>
+    <!-- Mirror panels -->
+    <path android:fillColor="#CE93D8" android:pathData="M25,15h30v95H25zM70,15h25v95H70zM110,15h25v95h-25zM150,15h25v95h-25z"/>
+    <!-- Handles -->
+    <path android:fillColor="#FFD54F" android:pathData="M53,58h5v8H53zM93,58h5v8H93zM133,58h5v8h-5zM173,58h5v8h-5z"/>
+    <!-- Top bar -->
+    <path android:fillColor="#4A148C" android:pathData="M20,10h160v8H20z"/>
+</vector>

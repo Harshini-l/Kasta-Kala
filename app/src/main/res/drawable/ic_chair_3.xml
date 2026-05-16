@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#E3F2FD" android:pathData="M0,0h200v120H0z"/>
+    <!-- Folded chair (compact view) -->
+    <!-- Back -->
+    <path android:fillColor="#1976D2" android:pathData="M75,15h50v55H75z"/>
+    <!-- Seat -->
+    <path android:fillColor="#1565C0" android:pathData="M70,68h60v12H70z"/>
+    <!-- Legs (X shape) -->
+    <path android:fillColor="#0D47A1" android:pathData="M80,80h8v30H80zM112,80h8v30h-8z"/>
+    <!-- Fold hinge -->
+    <path android:fillColor="#FFD54F" android:pathData="M95,68h10v5H95z"/>
+    <!-- Stacked chairs behind -->
+    <path android:fillColor="#42A5F5" android:pathData="M130,20h45v50h-45z"/>
+    <path android:fillColor="#1E88E5" android:pathData="M135,25h35v40h-35z"/>
+    <path android:fillColor="#64B5F6" android:pathData="M140,30h25v30h-25z"/>
+</vector>

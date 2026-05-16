@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#E8EAF6" android:pathData="M0,0h200v120H0z"/>
+    <!-- Desk top -->
+    <path android:fillColor="#5C6BC0" android:pathData="M10,40h180v10H10z"/>
+    <!-- Left side panel with drawers -->
+    <path android:fillColor="#3949AB" android:pathData="M10,50h35v60H10z"/>
+    <path android:fillColor="#7986CB" android:pathData="M13,55h29v15H13zM13,75h29v15H13zM13,95h29v12H13z"/>
+    <path android:fillColor="#FFD54F" android:pathData="M22,61h12v4H22zM22,81h12v4H22zM22,100h12v4H22z"/>
+    <!-- Right leg -->
+    <path android:fillColor="#3949AB" android:pathData="M175,50h15v60h-15z"/>
+    <!-- Monitor suggestion -->
+    <path android:fillColor="#263238" android:pathData="M80,15h80v25H80z"/>
+    <path android:fillColor="#37474F" android:pathData="M115,40h10v5h-10z"/>
+    <path android:fillColor="#455A64" android:pathData="M100,45h40v3h-40z"/>
+    <!-- Keyboard -->
+    <path android:fillColor="#90A4AE" android:pathData="M70,42h80v5H70z"/>
+</vector>

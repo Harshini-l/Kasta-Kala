@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#E8F5E9" android:pathData="M0,0h200v120H0z"/>
+    <!-- Glass top -->
+    <path android:fillColor="#B2EBF2" android:pathData="M30,50h140v8H30z"/>
+    <path android:fillColor="#80DEEA" android:pathData="M30,50h140v3H30z"/>
+    <!-- Wooden frame -->
+    <path android:fillColor="#6D4C41" android:pathData="M28,48h144v12H28z"/>
+    <!-- Legs -->
+    <path android:fillColor="#5D4037" android:pathData="M40,60h8v45H40zM152,60h8v45h-8z"/>
+    <!-- Cross bar -->
+    <path android:fillColor="#4E342E" android:pathData="M48,88h104v6H48z"/>
+    <!-- Decor on table -->
+    <path android:fillColor="#FF7043" android:pathData="M90,38h20v12H90z"/>
+    <path android:fillColor="#66BB6A" android:pathData="M80,42h8v8H80z"/>
+</vector>

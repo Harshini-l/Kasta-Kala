@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#E0F2F1" android:pathData="M0,0h200v120H0z"/>
+    <!-- Upper cabinets -->
+    <path android:fillColor="#00695C" android:pathData="M10,10h180v45H10z"/>
+    <path android:fillColor="#004D40" android:pathData="M10,10h180v5H10zM55,10h5v45H55zM100,10h5v45h-5zM145,10h5v45h-5z"/>
+    <path android:fillColor="#80CBC4" android:pathData="M15,18h35v32H15zM65,18h30v32H65zM110,18h30v32h-30zM155,18h30v32h-30z"/>
+    <!-- Counter -->
+    <path android:fillColor="#37474F" android:pathData="M10,55h180v8H10z"/>
+    <!-- Lower cabinets -->
+    <path android:fillColor="#00695C" android:pathData="M10,63h180v50H10z"/>
+    <path android:fillColor="#004D40" android:pathData="M55,63h5v50H55zM100,63h5v50h-5zM145,63h5v50h-5z"/>
+    <path android:fillColor="#80CBC4" android:pathData="M15,68h35v40H15zM65,68h30v40H65zM110,68h30v40h-30zM155,68h30v40h-30z"/>
+    <!-- Handles -->
+    <path android:fillColor="#FFD54F" android:pathData="M30,82h15v4H30zM75,82h15v4H75zM120,82h15v4h-15zM165,82h15v4h-15z"/>
+</vector>

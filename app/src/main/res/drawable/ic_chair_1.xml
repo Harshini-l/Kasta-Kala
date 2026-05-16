@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h200v120H0z"/>
+    <!-- Rocking chair back -->
+    <path android:fillColor="#8D6E63" android:pathData="M70,15h60v60H70z"/>
+    <!-- Cane pattern on back -->
+    <path android:fillColor="#A1887F" android:pathData="M75,20h50v50H75z"/>
+    <path android:fillColor="#8D6E63" android:pathData="M75,20h5v50H75zM95,20h5v50H95zM115,20h5v50h-5z"/>
+    <path android:fillColor="#8D6E63" android:pathData="M75,30h50v5H75zM75,50h50v5H75zM75,65h50v5H75z"/>
+    <!-- Seat -->
+    <path android:fillColor="#6D4C41" android:pathData="M65,72h70v15H65z"/>
+    <!-- Cushion -->
+    <path android:fillColor="#FF8A65" android:pathData="M68,74h64v11H68z"/>
+    <!-- Legs -->
+    <path android:fillColor="#5D4037" android:pathData="M72,87h8v20H72zM120,87h8v20h-8z"/>
+    <!-- Rockers -->
+    <path android:fillColor="#4E342E" android:pathData="M55,105 Q100,95 145,105" android:strokeColor="#4E342E" android:strokeWidth="5" android:fillColor="@android:color/transparent"/>
+</vector>

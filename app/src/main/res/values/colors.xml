@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#5D4037</color>          <!-- Warm Brown -->
+    <color name="primary_dark">#3E2723</color>      <!-- Dark Brown -->
+    <color name="primary_light">#8D6E63</color>     <!-- Light Brown -->
+    <color name="accent">#FF8F00</color>            <!-- Amber -->
+    <color name="accent_light">#FFB300</color>      <!-- Light Amber -->
+
+    <!-- Backgrounds -->
+    <color name="background">#FFF8F5</color>        <!-- Warm White -->
+    <color name="surface">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Status -->
+    <color name="error">#D32F2F</color>
+    <color name="success">#388E3C</color>
+
+    <!-- Material Theme required -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+</resources>

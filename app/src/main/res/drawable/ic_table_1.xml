@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h200v120H0z"/>
+    <!-- Table top -->
+    <path android:fillColor="#8D6E63" android:pathData="M15,45h170v12H15z"/>
+    <!-- Legs -->
+    <path android:fillColor="#6D4C41" android:pathData="M25,57h12v50H25zM163,57h12v50h-12z"/>
+    <!-- Cross support -->
+    <path android:fillColor="#5D4037" android:pathData="M37,90h126v8H37z"/>
+    <!-- Chairs suggestion -->
+    <path android:fillColor="#BCAAA4" android:pathData="M5,50h8v30H5zM187,50h8v30h-8z"/>
+    <path android:fillColor="#A1887F" android:pathData="M2,48h14v5H2zM184,48h14v5h-14z"/>
+</vector>

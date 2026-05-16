@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <path android:fillColor="#EFEBE9" android:pathData="M0,0h200v120H0z"/>
+    <!-- 4 chairs in a row -->
+    <!-- Chair 1 -->
+    <path android:fillColor="#8D6E63" android:pathData="M10,30h30v40H10z"/>
+    <path android:fillColor="#6D4C41" android:pathData="M10,68h30v10H10z"/>
+    <path android:fillColor="#5D4037" android:pathData="M13,78h6v25H13zM31,78h6v25H31z"/>
+    <!-- Chair 2 -->
+    <path android:fillColor="#8D6E63" android:pathData="M55,30h30v40H55z"/>
+    <path android:fillColor="#6D4C41" android:pathData="M55,68h30v10H55z"/>
+    <path android:fillColor="#5D4037" android:pathData="M58,78h6v25H58zM76,78h6v25H76z"/>
+    <!-- Chair 3 -->
+    <path android:fillColor="#8D6E63" android:pathData="M115,30h30v40h-30z"/>
+    <path android:fillColor="#6D4C41" android:pathData="M115,68h30v10h-30z"/>
+    <path android:fillColor="#5D4037" android:pathData="M118,78h6v25h-6zM136,78h6v25h-6z"/>
+    <!-- Chair 4 -->
+    <path android:fillColor="#8D6E63" android:pathData="M160,30h30v40h-30z"/>
+    <path android:fillColor="#6D4C41" android:pathData="M160,68h30v10h-30z"/>
+    <path android:fillColor="#5D4037" android:pathData="M163,78h6v25h-6zM181,78h6v25h-6z"/>
+    <!-- Cushions -->
+    <path android:fillColor="#FF8A65" android:pathData="M12,70h26v6H12zM57,70h26v6H57zM117,70h26v6h-26zM162,70h26v6h-26z"/>
+</vector>
